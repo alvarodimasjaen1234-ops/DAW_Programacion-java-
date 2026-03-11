@@ -1,0 +1,13 @@
+package repaso;
+
+public class DNI {
+    public int número;
+    public char letra;
+    public DNI(int n, char l){
+        this.número=n;
+        this.letra=l;
+    }
+    public DNI(String dni){
+        this(Integer.parseInt(dni.substring(0,dni.length()-1)),dni.charAt(dni.length()-1));
+    }
+}
